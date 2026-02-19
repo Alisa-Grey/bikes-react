@@ -1,0 +1,32 @@
+.list-container
+  display: flex
+  flex-direction: column
+  align-items: stretch
+  flex:  0 0 50%
+  max-width: calc(100% - 20px)
+  gap: 6px
+  height: calc(100vh - 110px)
+  padding: 20px
+  border-radius: 14px
+  background-color: rgba(#5c5c5c, 0.4)
+  overflow-y: auto
+  &::-webkit-scrollbar
+    width: 12px
+  &::-webkit-scrollbar-track
+    background: transparent
+  &::-webkit-scrollbar-thumb
+    border-radius: 14px
+    background: var(--light-green)
+    background-clip: content-box
+    border: 5px solid transparent
+  &__heading
+    font-weight: 500
+    color: var(--white)
+    
+
+
+.list
+  display: flex
+  flex-direction: column
+  align-items: stretch
+  gap: 10px

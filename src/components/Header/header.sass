@@ -1,0 +1,44 @@
+.header 
+  display: flex
+  justify-content: space-between
+  align-items: center
+  padding: 20px 0
+  &__inner-wrap
+    display: flex
+    justify-content: space-between
+    align-items: center
+    gap: 20px
+  &__logo
+    color: var(--white)
+  &__button
+    display: inline-flex
+    justify-content: center
+    align-items: center
+    will-change: transform
+    &:hover
+      animation: heartbeat 1s infinite
+    &:focus > .header____heart-icon > path
+      stroke: var(--dark-blue)
+      stroke-width:  2px
+  &__heart-icon > path
+    fill: var(--white)
+    will-change: stroke,  stroke-width
+    transition: stroke .2s ease-in-out
+  &__text
+    color: var(--white)
+    font-weight: 500
+
+
+@keyframes heartbeat 
+  0% 
+    transform: scale(1)
+  20% 
+    transform: scale(1.1)
+  40% 
+    transform: scale(1)
+  60% 
+    transform: scale(1.1)
+  80% 
+    transform: scale(1)
+  100% 
+    transform: scale(1)

@@ -1,0 +1,28 @@
+@use "sass:color"
+
+.network-card
+  display: flex
+  flex-direction: column
+  align-items: stretch
+  gap: 6px
+  padding: 10px
+  border-radius: 8px
+  color: var(--dark-blue)
+  background-color: rgba(#c1ecd9, 0.9)
+  cursor: pointer
+  will-change: background, box-shadow, transform, outline
+  transition: background-color 0.2s, box-shadow .3s, outline .2s ease-in-out
+  &:focus-visible
+    outline: 2px solid var(--white)  
+  &:hover
+    background-color: color.adjust(#c2e5c7, $lightness: 10%)
+  &:active
+    background-color: color.adjust(#c2e5c7, $blackness: 2%)
+  &.is-active
+    box-shadow: inset -1px -1px 8px 3px var(--dark-blue)
+  &__heading
+    font-size: 20px
+    font-weight: 500
+  &__text
+    font-size: 14px
+    

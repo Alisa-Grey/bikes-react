@@ -1,3 +1,7 @@
+# Bikes rental app
+An app that displays lists of bike rental networks and stations within them, with the ability to add them to favorites.
+Stack: TypeScript + React + Zustand + Sass
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
